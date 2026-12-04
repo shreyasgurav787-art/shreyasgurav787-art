@@ -1,68 +1,55 @@
-<h1 align="center">Hi, I'm Shreyas 👋</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile;Passionate+about+code+and+creativity;Always+learning+something+new" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=220&section=header&text=Hi%20there%2C%20I'm%20____&fontSize=48&fontColor=ffffff&animation=twinkling&fontAlignY=38&desc=Your%20Name%20Here&descAlignY=58&descAlign=50" width="100%" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Location-Your%20City-blue?style=for-the-badge" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=26&duration=3000&pause=1000&color=00D4FF&center=true&vCenter=true&width=700&lines=Developer+%7C+Creator+%7C+Learner;Building+something+awesome;Your+tagline+goes+here" alt="Typing SVG" />
 
----
+<br/>
 
-### 🔭 About Me
+<img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-00C853?style=for-the-badge&logo=githubsponsors&logoColor=white" />
+<img src="https://img.shields.io/badge/Location-Your%20City-2962FF?style=for-the-badge&logo=googlemaps&logoColor=white" />
+<img src="https://img.shields.io/badge/Availability-Your%20Status-FF6D00?style=for-the-badge&logo=hourglass&logoColor=white" />
 
-- 🌱 I'm currently working on **your project here**
-- 📚 I'm currently learning **your current learning topic**
-- 🤝 I'm looking to collaborate on **your collaboration interest**
-- 🆘 I'm looking for help with **what you need help with**
-- 💬 Ask me about **your expertise topics**
-- 📫 How to reach me: **your email or LinkedIn**
-- 👤 Pronouns: **your pronouns**
-- ⚡ Fun fact: **your fun fact**
+</div>
 
----
+<br/>
 
-### 🛠️ Tech Stack & Skills
+<div align="center">
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
-</p>
+### 🧊 About Me
 
-<p>
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-</p>
+</div>
 
----
+<table align="center">
+<tr>
+<td width="55%" valign="top">
 
-### 📊 GitHub Stats
+- 🌱 **Currently working on:** `Your project`
+- 📚 **Currently learning:** `Your topic`
+- 🤝 **Looking to collaborate on:** `Your interest`
+- 🆘 **Looking for help with:** `Your need`
+- 💬 **Ask me about:** `Your expertise`
+- ⚡ **Fun fact:** `Your fun fact`
 
-<p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shreyasgurav787-art&show_icons=true&theme=tokyonight" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasgurav787-art&layout=compact&theme=tokyonight" />
-</p>
+</td>
+<td width="45%" align="center" valign="middle">
 
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyasgurav787-art&theme=tokyonight" />
-</p>
+<img src="https://img.shields.io/badge/Pronouns-Your%20Pronouns-8E24AA?style=for-the-badge" />
+<br/><br/>
+<img src="https://img.shields.io/badge/Email-your%40email.com-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
 
----
+</td>
+</tr>
+</table>
 
-### 📈 Connect With Me
+<br/>
 
-<p align="center">
-  <a href="https://linkedin.com/in/your-profile"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="mailto:your@email.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /></a>
-  <a href="https://your-portfolio.com"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
-</p>
+<div align="center">
 
----
+### 🛠️ Tech Stack
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! ⭐
-</p>
+<img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode,react,nodejs" />
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/-HTML5-E34F26?style=fo
