@@ -1,15 +1,21 @@
-<h1 align="center">Hi, I'm Shreyas 👋</h1>
+<div align="center">
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&center=true&vCenter=true&width=600&lines=Welcome+to+my+GitHub+profile;Passionate+about+code+and+creativity;Always+learning+something+new" alt="Typing SVG" />
-</p>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Hi,%20I'm%20Shreyas%20👋&fontSize=52&fontColor=00f5d4&fontAlignY=38&desc=Digital%20Creator%20·%20Code%20Explorer&descAlign=50&descAlignY=60&descColor=b8c1ec" alt="Header" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-brightgreen?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Location-Your%20City-blue?style=for-the-badge" />
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00F5D4&center=true&vCenter=true&random=false&width=640&lines=Welcome+to+my+digital+corner;Passionate+about+code+and+creativity;Always+learning+something+new;Building+things+for+the+web+%E2%9A%A1" alt="Typing SVG" />
+
+<br/>
+
+<img src="https://img.shields.io/badge/Status-Open%20to%20Collaborate-00f5d4?style=for-the-badge&labelColor=0f0c29" />
+<img src="https://img.shields.io/badge/Location-Your%20City-7b2ff7?style=for-the-badge&labelColor=0f0c29" />
+
+</div>
 
 ---
+
+<table>
+<tr>
+<td width="60%" valign="top">
 
 ### 🔭 About Me
 
@@ -22,15 +28,25 @@
 - 👤 Pronouns: **your pronouns**
 - ⚡ Fun fact: **your fun fact**
 
+</td>
+<td width="40%" align="center" valign="middle">
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=gradient&customColorList=6,12,24&height=10&width=300" /><br/>
+<img width="220" src="https://raw.githubusercontent.com/shreyasgurav787-art/shreyasgurav787-art/main/assets/avatar-placeholder.svg" alt="Avatar" onerror="this.style.display='none'" />
+
+</td>
+</tr>
+</table>
+
 ---
 
 ### 🛠️ Tech Stack & Skills
 
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode" />
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=html,css,js,python,git,github,vscode&theme=dark" />
 </p>
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
   <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
@@ -43,12 +59,12 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shreyasgurav787-art&show_icons=true&theme=tokyonight" />
-  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasgurav787-art&layout=compact&theme=tokyonight" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=shreyasgurav787-art&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=shreyasgurav787-art&layout=compact&theme=tokyonight&hide_border=true" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyasgurav787-art&theme=tokyonight" />
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=shreyasgurav787-art&theme=tokyonight&hide_border=true" />
 </p>
 
 ---
@@ -64,5 +80,5 @@
 ---
 
 <p align="center">
-  ⭐ Thanks for visiting my profile! ⭐
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&text=⭐%20Thanks%20for%20visiting!%20⭐&fontSize=20&fontColor=00f5d4" alt="Footer" />
 </p>
